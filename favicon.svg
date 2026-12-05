@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Chess Mastery Studio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#282521"/>
+      <stop offset="100%" stop-color="#161512"/>
+    </linearGradient>
+    <linearGradient id="piece" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#F5F0E4"/>
+      <stop offset="100%" stop-color="#D4C7AE"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#65A375" stroke-width="2.5"/>
+  <!-- Stylized tournament Staunton Knight silhouette -->
+  <path
+    d="M21 50h24v-4.5H21V50zm2.5-7h19c-.4-5.2-1.8-9.2-4.6-13.2-2.6-3.7-2.4-7.4-.2-10.2 1.2-1.5 2.7-2.4 4.3-2.9l-.9-3.6c-2.6.2-5.1 1-7.2 2.4l-2.5-3.3-2.6 2.9c-4.7 1.4-8.8 5.2-10.4 10.6-.4 1.3.1 2.7 1.2 3.4 1.5 1 3.5.7 4.7-.5l3.7-3.4c.7-.6 1.7-.4 2 .4.4 1.1-.1 2.4-1.2 3.1-3.3 2.1-5.2 6.2-5.3 11.3z"
+    fill="url(#piece)"
+  />
+  <circle cx="26.5" cy="21.5" r="1.4" fill="#1F1D1A"/>
+  <rect x="19" y="51.5" width="28" height="3" rx="1.5" fill="#65A375"/>
+</svg>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess Mastery Studio | Stockfish 19, Maia-3, Pro Scouting & FSRS v5</title>
+    <meta
+      name="description"
+      content="Local-first Rust/WASM chess mastery studio featuring Stockfish 19 NNUE, Maia-3 human sparring, 40-game Pro Scouting, FSRS v5 opening drills, 50k CC0 puzzles and Woodpecker cycles, Visualization Dojo, Syzygy 7-man endgames, Dual Null-Move XAI Coach, and Lichess Study Sync."
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B0B0C" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F6F4" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Chess Mastery Studio" />
+    <meta
+      property="og:title"
+      content="Chess Mastery Studio | Stockfish 19, Maia-3, Pro Scouting & FSRS v5"
+    />
+    <meta
+      property="og:description"
+      content="Train openings with FSRS v5 and Lichess Study Sync, spar against Maia-3 and Stockfish 19 NNUE, scout 40-game archives across six pillars, solve 50k CC0 puzzles, and practice Syzygy 7-man endgames locally in your browser."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Chess Mastery Studio | Stockfish 19, Maia-3, Pro Scouting & FSRS v5"
+    />
+    <meta
+      name="twitter:description"
+      content="Local-first Rust/WASM chess trainer with Stockfish 19 NNUE, Maia-3 neural sparring, Pro Scouting, FSRS v5, 50k CC0 puzzles, Visualization Dojo, Syzygy 7-man endgames, and Dual Null-Move XAI Coach."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var theme = 'dark';
+        try {
+          var raw = localStorage.getItem('ui_theme');
+          if (raw === 'light' || raw === 'paper') theme = 'light';
+          else if (raw === 'dark' || raw === 'ink') theme = 'dark';
+          else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) theme = 'light';
+        } catch (e) {
+          theme = 'dark';
+        }
+        root.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="preload" href="./fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="./assets/index-D_hIxeLD.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-D20TfgtI.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-chess-BMRg3LQZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/course-caro-main--jB1vj7s.js">
+    <link rel="modulepreload" crossorigin href="./assets/course-caro-ChEZYQN-.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-icons-BrZw0MZG.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BLbh5H_2.css">
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+  </body>
+</html>

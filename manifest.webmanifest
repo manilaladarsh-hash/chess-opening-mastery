@@ -1,0 +1,19 @@
+{
+  "name": "Chess Mastery Studio",
+  "short_name": "Chess Studio",
+  "description": "Local-first Rust/WASM chess mastery studio with Stockfish 19 NNUE, Maia-3 sparring, 40-game Pro Scouting, FSRS v5 drills, 50k CC0 puzzles, Visualization Dojo, Syzygy 7-man endgames, Dual Null-Move XAI Coach, and Lichess Study Sync.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B0B0C",
+  "theme_color": "#0B0B0C",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
